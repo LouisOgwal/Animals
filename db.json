@@ -1,0 +1,24 @@
+{
+  "animals": [
+    {
+      "id": "1",
+      "name": "Lion",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Elephant",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Giraffe",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Giraffe_standing.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Panda",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG"
+    }
+  ]
+}
